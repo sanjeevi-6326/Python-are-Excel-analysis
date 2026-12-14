@@ -1,0 +1,32 @@
+Q1 Total sales: 15708500
+Q2 Average order value: 42686
+Q3 Sales by city:
+city
+Chennai       4389500
+Madurai       4273000
+Salem         4119500
+Coimbatore    2926500
+Name: amount, dtype: int64
+Q4 Sales by month:
+month
+2026-01     524500
+2026-02     648000
+2026-03    1433500
+2026-04    1718000
+2026-05    1364000
+2026-06    1433500
+2026-07    1912500
+2026-08    2367500
+2026-09    1279000
+2026-10     582000
+2026-11    1447000
+2026-12     999000
+Name: amount, dtype: int64
+Q5 Top 5 customers:
+name
+Customer 013    367500
+Customer 067    346000
+Customer 096    333000
+Customer 011    315000
+Customer 112    315000
+Name: amount, dtype: int64

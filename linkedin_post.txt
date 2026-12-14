@@ -1,0 +1,13 @@
+⚖️ Python vs Excel: same 5 questions
+
+I answered the same questions on sample sales data in both tools.
+
+🔹 Matching answers from both
+🔹 Excel: easy to see and share
+🔹 pandas: easier to repeat and review
+
+My takeaway: choose the tool based on the job. For a one-off look, Excel; for a repeated report, Python.
+
+GitHub: [your repo link]
+
+#Python #Excel #Pandas #DataAnalytics #BTech #AIandDS #LearningInPublic
